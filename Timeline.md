@@ -4,13 +4,18 @@ This list changes frequently to account for new realizations. When something is
  * Just the time to make the art
  * Rendering pipeline
  * Level loading
- * In-world editing (port javascript)
+ * _(debug)_ In-world editing (port javascript)
+ * _(debug)_ [[Character Editor State]]
 
 # July (Metalwrath)
  * World
  * GUI
  * Character
  * Main mechanic
+ * [[World State]]
+ * [[Battle State]]
+ * [[Avatar]]
+ * [[Entity]]
 
 # August (Carved from Stone)
  * Command and Action system
@@ -26,6 +31,7 @@ This list changes frequently to account for new realizations. When something is
  * Flesh-out Ability Effects
  * Create all abilities
  * Levelling
+ * [[Skill State]]
 
 # October (The Mantle)
  * Equipment dictate avatar slots
