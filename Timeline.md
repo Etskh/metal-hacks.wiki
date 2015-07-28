@@ -10,12 +10,10 @@ This list changes frequently to account for new realizations. When something is
 # July (Metalwrath)
  * World
  * GUI
- * Character
+ * [[Character]]
  * Main mechanic
  * [[World State]]
  * [[Battle State]]
- * [[Avatar]]
- * [[Entity]]
 
 # August (Carved from Stone)
  * Command and Action system
