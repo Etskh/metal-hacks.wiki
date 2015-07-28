@@ -4,6 +4,7 @@ This list changes frequently to account for new realizations. When something is
  * Just the time to make the art
  * Rendering pipeline
  * Level loading
+ * Consumables?
  * _(debug)_ In-world editing (port javascript)
  * _(debug)_ [[Character Editor State]]
 
