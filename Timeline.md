@@ -12,7 +12,7 @@ This list changes frequently to account for new realizations. When something is
  * World
  * GUI
  * [[Character]]
- * Main mechanic
+ * [[Main mechanic]]
  * [[World State]]
  * [[Battle State]]
 
