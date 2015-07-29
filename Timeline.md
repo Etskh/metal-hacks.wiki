@@ -5,7 +5,7 @@ This list changes frequently to account for new realizations. When something is
  * Rendering pipeline
  * Level loading
  * Consumables?
- * Riffs
+ * [[Riffs|Main-Mechanic#riffs]]
  * _(debug)_ In-world editing (port javascript)
  * _(debug)_ [[Character Editor State]]
 
