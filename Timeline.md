@@ -17,14 +17,14 @@ This list changes frequently to account for new realizations. When something is
  * [[World State]]
  * [[Battle State]]
 
-# World Map (August-September)
+# World Map (September)
  * Command and Action system
      * Grounds for scripting actions later
      * Able to queue "move here and do this"
  * Walk around world
  * Interacting with world elements
 
-# September (Deliverance)
+# Skills and Levelling
  * Skill tree
      * Full tree laid out
      * Nodes are traversable
@@ -33,19 +33,19 @@ This list changes frequently to account for new realizations. When something is
  * Levelling
  * [[Skill State]]
 
-# October (The Mantle)
+# Equipment and Inventory
  * Equipment dictate avatar slots
  * Several instruments
  * Inventory
  * [[Tour-van]] [#15](/Etskh/metal-hacks/issues/15)
 
-# November
+# Narrative
  * Dialogue
  * Scripted sequences
  * Merchants
  * _(marketing)_ Client-facing website
 
-# December
+# Extra Content
  * New area
  * New NPCs
  * _(marketing)_ Start documenting production
