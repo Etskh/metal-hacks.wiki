@@ -9,15 +9,15 @@ This list changes frequently to account for new realizations. When something is
  * _(debug)_ In-world editing (port javascript)
  * _(debug)_ [[Character Editor State]]
 
-# July (Metalwrath)
+# Main Mechanic (July-August)
  * World
- * GUI
+ * GUI [#1](/Etskh/metal-hacks/issues/1)
  * [[Character]]
  * [[Main mechanic]]
  * [[World State]]
  * [[Battle State]]
 
-# August (Carved from Stone)
+# World Map (August-September)
  * Command and Action system
      * Grounds for scripting actions later
      * Able to queue "move here and do this"
@@ -37,7 +37,7 @@ This list changes frequently to account for new realizations. When something is
  * Equipment dictate avatar slots
  * Several instruments
  * Inventory
- * [[Tour-van]] #15
+ * [[Tour-van]] [#15](/Etskh/metal-hacks/issues/15)
 
 # November
  * Dialogue
