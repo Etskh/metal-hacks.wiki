@@ -1,7 +1,9 @@
+[Issue #15](/Etskh/metal-hacks/issues/15)
+
 # Summary
 
 The tour-van is a prop that can be activated to portal to a different world.
-[#15](/Etskh/metal-hacks/issues/15)
+
 
 # Design
 
