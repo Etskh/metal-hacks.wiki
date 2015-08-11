@@ -21,4 +21,4 @@ Using ImageMagick, we stitch together the appropriate renders from Blender. Mayb
 Using a default skin-colour, the layers are assembled in the engine to form the animated tilesheets for each character. This actually was the first to get working.
 
 ```actionscript
-`Avatar.combineBitmaps( slots:Array<Slot> );`
+Avatar.combineBitmaps( slots:Array<Slot> );
