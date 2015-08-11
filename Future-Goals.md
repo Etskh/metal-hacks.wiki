@@ -4,13 +4,9 @@ This is a collection of issues for the future. They are not yet made into GitHub
 This list can be thought of necessary functionality for the larger-scale goals in the [[Timeline]]. It will not update frequently, but when it does, there is a great big shuffle of the items.
 
 # Active
- * [#30](/Etskh/metal-hacks/issues/30) Character creates avatar
- * [#26](/Etskh/metal-hacks/issues/26) Create monster asset
 
 # Immediate
 
- * [#34](/Etskh/metal-hacks/issues/34) Create 2 creature avatars on BattleInit
- * [#26](/Etskh/metal-hacks/issues/26) Use a simple image in SMD-space
  * [#16](/Etskh/metal-hacks/issues/16) When the user clicks on the dude, have his name appear over his head
  * [#35](/Etskh/metal-hacks/issues/35) Create mandatory Layout field (first one is hard)
  * [#27](/Etskh/metal-hacks/issues/27) Screen-space layout
