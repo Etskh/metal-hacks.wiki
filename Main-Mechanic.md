@@ -23,14 +23,5 @@ Combat only lasts for as many riffs as the player chose, or if they lengthened i
 
 # Technical
 
-## StatBlock
-
-## Character
-
-## Buff
-
-## Riff
-
-## Ability
-
+TODO: make this
 
