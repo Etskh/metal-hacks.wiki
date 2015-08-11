@@ -18,8 +18,7 @@ All items are stored as a JSON file that sits on the top of the hierarchy.
   "mesh"   : "assets/character/debug/base.blend",
   "slot"   : "debug"
 }]
-
-
+```
 
 
 # Rendering
@@ -38,3 +37,4 @@ Using a default skin-colour, the layers are assembled in the engine to form the 
 
 ```actionscript
 world.Avatar.combineBitmaps( slots:Array<Slot> );
+```
