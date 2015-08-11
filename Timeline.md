@@ -2,7 +2,7 @@
 This list changes frequently to account for new realizations. When something is 
 
  * Just the time to make the art
- * Rendering pipeline
+ * [[Rendering pipeline]]
  * Level loading
  * Consumables?
  * [[Riffs|Main-Mechanic#riffs]]
