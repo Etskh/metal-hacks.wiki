@@ -7,6 +7,7 @@ The asset pipeline uses several open-source tools to go from raw assets to baked
 All items are stored as a JSON file that sits on the top of the hierarchy. 
 
 ```JSON
+/* slots.json */
 [{
   "name"   : "Hard Face",
   "texture": "assets/character/face/hardface.png",
@@ -34,6 +35,8 @@ Using ImageMagick, we stitch together the appropriate renders from Blender. Mayb
 # Layering (in engine)
 
 Using a default skin-colour, the layers are assembled in the engine to form the animated tilesheets for each character. This actually was the first to get working.
+
+This is where the engine actually takes the raw slots (rendered images in SMD-space) and converts them to the more useful RGB-space. The resulting tilesheets get layered together and made into the spritesheets they were meant to be!
 
 ```actionscript
 world.Avatar.combineBitmaps( slots:Array<Slot> );
